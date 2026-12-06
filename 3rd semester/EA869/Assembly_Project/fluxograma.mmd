@@ -1,0 +1,18 @@
+flowchart TD
+    A([Inicio]) --> B[Inicializar pilha]
+    B --> C[Empilhar N e K]
+    C --> D[Chamar combina]
+    D --> E{K igual a 1?}
+    E -- Sim --> F[Resultado igual a N]
+    E -- Nao --> G{K igual a N?}
+    G -- Sim --> H[Resultado igual a 1]
+    G -- Nao --> I[Preparar N menos 1 e K]
+    I --> J[Calcular combina recursivamente]
+    J --> K[Preparar N menos 1 e K menos 1]
+    K --> L[Calcular combina recursivamente]
+    L --> M[Somar os dois resultados]
+    F --> N[Empilhar resultado e retornar]
+    H --> N
+    M --> N
+    N --> O[Principal recupera o resultado]
+    O --> P([Fim])
