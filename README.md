@@ -8,14 +8,14 @@ For my portfolio, I will publish projects only from the courses selected below a
 
 ### Programming and digital computing
 
-- `MC102` · Algorithms and Computer Programming
-- `EA869` · Introduction to Digital Computing Systems
-- `EA772` · Logic Circuits
+- `MC102` · Algorithms and Computer Programming ✓
+- `EA869` · Introduction to Digital Computing Systems ✓
+- `EA772` · Logic Circuits ✓
 - `EA773` · Logic Circuits Laboratory
 
 ### Numerical methods, probability and optimization
 
-- `MS211` · Numerical Calculus
+- `MS211` · Numerical Calculus ✓
 - `EA044` · Planning and Analysis of Production Systems
 
 ### Signals, systems and communications
@@ -35,7 +35,7 @@ For my portfolio, I will publish projects only from the courses selected below a
 
 ### Circuits and electronics
 
-- `EE103` · Electrical Engineering Laboratory I
+- `EE103` · Electrical Engineering Laboratory I ✓
 - `EE533` · Basic Electronics I
 - `EE534` · Applied Electronics Laboratory
 - `EE642` · Electronics II
